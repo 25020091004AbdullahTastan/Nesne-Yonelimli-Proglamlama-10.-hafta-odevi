@@ -1,4 +1,5 @@
-# Nesne-Yonelimli-Proglamlama-10.-hafta-odevi  Java Swing - Online Kütüphane Sistemi
+# Nesne-Yonelimli-Proglamlama-10.-hafta-odevi  
+Java Swing - Online Kütüphane Sistemi
 
 Java Swing ve OOP mantığı kullanılarak geliştirilmiş, çok ekranlı masaüstü kütüphane otomasyon uygulaması.
 
